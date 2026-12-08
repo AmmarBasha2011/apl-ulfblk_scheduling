@@ -1,0 +1,20 @@
+{
+  "name": "ulfblk_scheduling",
+  "package": "ulfblk-scheduling",
+  "version": "1.0.0",
+  "title": "مكتبة ulfblk_scheduling للغة APL",
+  "description": "مكتبة ulfblk_scheduling للغة APL. كلمات عربية للغة APL تلف حزمة ulfblk_scheduling.",
+  "entry": "ulfblk_scheduling_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ulfblk-scheduling"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ulfblk_scheduling"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ulfblk_scheduling"
+}
